@@ -1,11 +1,11 @@
 # Hola, soy Edgardo López Heredia
 
-Estudiante de Ingeniería de Telecomunicaciones en la **UNMSM** (Lima, Perú), enfocado en **IoT, radiofrecuencia (RF), redes de telecomunicaciones y sistemas embebidos**. Miembro del área de Proyectos en **IEEE ComSoc PUCP**.
+Estudiante de Ingeniería de Telecomunicaciones en la **UNMSM** (Lima, Perú), enfocado en **IoT, radiofrecuencia (RF), redes de telecomunicaciones y sistemas embebidos**. Miembro del área de Proyectos en **IEEE ComSoc**.
 
 ### Tecnologías y herramientas
-- **Hardware & RF:** ESP32 (WROOM / S3 / C3), RAK3172 (LoRa/LoRaWAN), Seeed Studio XIAO nRF52840, Arduino, MPU6050, PCA9685, diseño de antenas Yagi-Uda (2.4 GHz).
+- **Hardware & RF:** ESP32 (WROOM / S3 / C3), RAK3172 (LoRa/LoRaWAN),MPU6050, PCA9685, diseño de antenas Yagi-Uda (2.4 GHz).
 - **Redes & Telemetría:** Mosquitto MQTT, Node-RED, InfluxDB, Grafana, Wireshark, Cisco Packet Tracer, GNS3.
-- **Software & Datos:** Python 3 (`numpy`, `pandas`, `scikit-learn`, `matplotlib`), C/C++, MATLAB/Simulink, Docker, Linux (WSL2/Ubuntu), LaTeX.
+- **Software & Datos:** Python 3 (`numpy`, `pandas`, `scikit-learn`, `matplotlib`), C/C++, Docker, Linux (WSL2).
 
 ### Proyectos destacados
 - **VIGÍA-24G:** Sistema autónomo de alineación de antenas direccionales 2.4 GHz con ESP32, doble servo Pan-Tilt, InfluxDB y regresión con procesos gaussianos (GPR).

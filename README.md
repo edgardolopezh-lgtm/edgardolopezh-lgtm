@@ -9,7 +9,7 @@ Estudiante de Ingeniería de Telecomunicaciones en la **UNMSM** (Lima, Perú), e
 
 ### Proyectos destacados
 - **VIGÍA-24G:** Sistema autónomo de alineación de antenas direccionales 2.4 GHz con ESP32, doble servo Pan-Tilt, InfluxDB y regresión con procesos gaussianos (GPR).
-- **LoRaWAN Seismic Node:** Prototipo de red en estrella para alerta sísmica temprana usando módulos RAK3172, MPU6050 y stack local MQTT + Grafana.
+- **(En proceso) LoRaWAN Seismic Node:** Prototipo de red en estrella para alerta sísmica temprana usando módulos RAK3172, MPU6050 y stack local MQTT + Grafana.
 - **Eco-Generador Portátil:** Cosechador biomecánico de energía con generador paso a paso, supercondensadores, INA219 y telemetría BLE en XIAO nRF52840.
 
 ### Contacto

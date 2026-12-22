@@ -9,8 +9,8 @@ Estudiante de Ingeniería de Telecomunicaciones en la **UNMSM** (Lima, Perú), e
 
 ### Proyectos destacados
 - **VIGÍA-24G:** Sistema autónomo de alineación de antenas direccionales 2.4 GHz con ESP32, doble servo Pan-Tilt, InfluxDB y regresión con procesos gaussianos (GPR).
+- **SISTEMA-IOT-CONTRA-HELADAS** Sistem autonomo de monitoreo ambiental contra las heladas, Sensores (D18B20, BME), Actuadores (Motores DC, Plancha de calor), Integrando la comunicación LoRa entr el nodo receptor y emisor, Tomando en cuenta el flujo de datos para la visualización de datos (Influx, Grafanna)
 - **(En proceso) LoRaWAN Seismic Node:** Prototipo de red en estrella para alerta sísmica temprana usando módulos RAK3172, MPU6050 y stack local MQTT + Grafana.
-- **Eco-Generador Portátil:** Cosechador biomecánico de energía con generador paso a paso, supercondensadores, INA219 y telemetría BLE en XIAO nRF52840.
 
 ### Contacto
 - LinkedIn: [linkedin.com/in/edgardo-lopez-heredia](linkedin.com/in/franco-lopez-heredia)

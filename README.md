@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Edgardo López Heredia
 
-<!--
-**edgardolopezh-lgtm/edgardolopezh-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de Telecomunicaciones en la **UNMSM** (Lima, Perú), enfocado en **IoT, radiofrecuencia (RF), redes de telecomunicaciones y sistemas embebidos**. Miembro del área de Proyectos en **IEEE ComSoc PUCP**.
 
-Here are some ideas to get you started:
+### Tecnologías y herramientas
+- **Hardware & RF:** ESP32 (WROOM / S3 / C3), RAK3172 (LoRa/LoRaWAN), Seeed Studio XIAO nRF52840, Arduino, MPU6050, PCA9685, diseño de antenas Yagi-Uda (2.4 GHz).
+- **Redes & Telemetría:** Mosquitto MQTT, Node-RED, InfluxDB, Grafana, Wireshark, Cisco Packet Tracer, GNS3.
+- **Software & Datos:** Python 3 (`numpy`, `pandas`, `scikit-learn`, `matplotlib`), C/C++, MATLAB/Simulink, Docker, Linux (WSL2/Ubuntu), LaTeX.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos destacados
+- **VIGÍA-24G:** Sistema autónomo de alineación de antenas direccionales 2.4 GHz con ESP32, doble servo Pan-Tilt, InfluxDB y regresión con procesos gaussianos (GPR).
+- **LoRaWAN Seismic Node:** Prototipo de red en estrella para alerta sísmica temprana usando módulos RAK3172, MPU6050 y stack local MQTT + Grafana.
+- **Eco-Generador Portátil:** Cosechador biomecánico de energía con generador paso a paso, supercondensadores, INA219 y telemetría BLE en XIAO nRF52840.
+
+### Contacto
+- LinkedIn: [linkedin.com/in/edgardo-lopez-heredia](linkedin.com/in/franco-lopez-heredia)
